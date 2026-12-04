@@ -11,5 +11,5 @@ so the team can run and maintain them afterward.
 ## More
 
 - [ehcastroh.me](https://ehcastroh.me) - projects, teaching, writing, CV
-- [Open-source notebooks](https://github.com/ehcastroh-teach)
-- [LinkedIn](https://www.linkedin.com/in/ehcastroh/)
+- [github/ehcastroh-teach](https://github.com/ehcastroh-teach) - Open-source learning material (AI / ML / DS)
+- [LinkedIn](https://www.linkedin.com/in/ehcastroh/) 
