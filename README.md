@@ -1,6 +1,8 @@
-Applied AI engineer & educator
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
+  <img src="assets/hero-light.png" alt="Elias Castro Hernandez - applied AI engineer and educator. I build AI systems people can govern, evaluate, and maintain." width="800">
+</picture>
 
-**I build AI systems people can govern, evaluate, and maintain.**
 **I teach hard AI concepts through runnable, self-contained lessons.**
 
 # Elias Castro Hernandez
